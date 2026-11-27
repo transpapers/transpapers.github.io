@@ -87,7 +87,7 @@ export const KYCoverSheetMap: Formfill[] = [
     fieldName: "13",
   }),
   (applicant) => ({
-    text: `${applicant.birthCity}, ${applicant.birthCounty} county, ${abbreviateJurisdiction(applicant.birthJurisdictionName ?? "")}`,
+    text: `${applicant.birthCity ?? ""}, ${applicant.birthCounty ?? ""} county, ${abbreviateJurisdiction(applicant.birthJurisdictionName ?? "") ?? ""}`,
     fieldName: "14",
   }),
   (applicant) => ({
