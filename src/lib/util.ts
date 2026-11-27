@@ -180,6 +180,19 @@ export function numericalAge(birthdate: string): number {
 }
 
 /*!
+ * For current date fields with a leading "2" for the 2000's this 
+ * allows for the rest of the year to be placed.
+ * @return {string}
+ */
+export function yearNoLeadDigit(): string {
+
+  const thisYear = new Date().getFullYear().toString();
+  const threeDigitYear = Number.parseInt(thisYear.substring(1, 4), 4).toString();
+
+  return threeDigitYear;
+}
+
+/*!
  * Format a Date as a string
  * @param {string} date - date, formatted as YYYY-MM-DD.
  * @param {DateFormat} fmt - Ugh
